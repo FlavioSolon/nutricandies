@@ -1,0 +1,132 @@
+title: Instituto Educações - Bolsas de Estudo
+description: O Instituto Educações é uma plataforma de bolsas de estudo que conecta estudantes com bolsas de estudo em todo o Brasil.
+navigation: false
+hero:
+  imageAlt: Banner Bolsas de Estudo
+  # title: Nutrindo a vida com mais sabor
+  # description: Da creche ao pós-dotourado | Seleção social e acompanhamento durante o curso. 
+  # links:
+  #   - label: Buscar Minha Bolsa
+  #     to: '/bolsas'
+  #     size: xl
+  #     color: cyan
+  #     icon: i-heroicons-cursor-arrow-rays
+  #     trailing: true
+sections:
+  - title: Por que o programa Bolsa Educações é a sua melhor opção?
+    description: O Instituto Educações concede benefícios reais a estudantes que precisam de apoio para manter as suas mensalidades. Os bolsistas podem participar de projetos especiais e são acompanhados por todo o curso.
+    id: features
+    align: left
+    image:
+      url: '../public/imagem1.webp' #width: 720px; height: 580px;
+      alt: Bolsas de Estudo
+    features:
+      - name: Bolsas para Áreas Estratégicas
+        description: Concedemos bolsas para diversas áreas do conhecimento, incentivando e fortalecendo os bolsistas para que tenham êxito em suas carreiras.
+        icon: i-heroicons-check
+      - name: Bolsas para Todos os Níveis Educacionais
+        description: No programa de bolsas é projetado para que os estudantes alcancem seus objetivos acadêmicos e fortaleçam uma rede de aprendizagem e responsabilidade social.
+        icon: i-heroicons-arrow-trending-up
+  - title: Benefícios de Verdade
+    description: O Instituto Educações possui parceiros educacionais com relevante responsabilidade social. A bolsa de estudo é uma importante conquista para os estudantes':' requer seleção e acompanhamento dos beneficiários.
+    align: right
+    image:
+      url: '../public/imagem2.webp' #width: 720px; height: 580px;
+      alt: Bolsas de Estudo
+    features:
+      - name: Processo de Seleção
+        description: Os candidatos selecionados recebem a bolsa de estudo em processo simples e imediato, assumindo compromissos como bolsistas.
+        icon: i-heroicons-rocket-launch
+      - name:  Portal do Bolsista
+        description: Os bolsistas têm acesso a um portal exclusivo, no qual podem acompanhar o andamento da sua bolsa de estudo e benefícios na rede de parceiros.
+        icon: i-heroicons-presentation-chart-line
+      - name: Suporte durante o curso
+        description: Temos uma equipe de suporte para ajudar os bolsistas desde a seleção até a conclusão do curso.
+        icon: i-heroicons-phone
+features:
+  title: Links Rápidos
+  description: Acesse rapidamente as principais páginas e serviços do Instituto Educações
+  items:
+    - title: 80% DO CACAU DESCARTADO
+      description: 'MEL DE CACAU: doce líquido rico em antioxidantes, vitaminas e minerais, subaproveitado. Açúcar e doces pobres nutricionalmente'
+      icon: i-heroicons-user-circle
+      to: https://inscricao.educacoes.com.br/login
+      target: _blank
+      external: true
+    - title: Portal de Notícias
+      to: '/noticias'
+      description: Fique por dentro de todas as novidades e informações.
+      icon: i-heroicons-newspaper
+    - title: Credenciamento de Instituições
+      to: '/credenciamento'
+      description: Credencie sua instituição de ensino e ofereça bolsas de estudo
+      icon: i-heroicons-check-badge
+testimonials:
+  headline: Testemunhos
+  title: O que falaram sobre nós
+  description: Veja o que estão falando sobre o Instituto Educações.
+  items:
+    - quote: Eu tive uma experiência incrível com o Instituto Educações. Eles me ajudaram a encontrar a bolsa de estudo perfeita para mim e me guiaram durante todo o processo.
+      author:
+        name: Vítor S.
+        description: Bolsista
+        avatar:
+          alt: Vítor Souza
+          loading: lazy
+    - quote: Receber uma bolsa de estudos foi um sonho realizado! Graças ao Instituto Educações, consegui acesso a oportunidades incríveis que antes pareciam inalcançáveis. Sou imensamente grata.
+      author:
+        name:  Elisandra C.
+        description: Bolsista
+        avatar:
+          alt: Elisandra Costa
+          loading: lazy
+    - quote:  O Instituto Educações simplificou minha busca por bolsas de estudo. consegui bolsa para o curso que sempre sonhei em fazer. Obrigado!
+      author:
+        name: Evelyn C.
+        description: Bolsista
+        avatar:
+          alt: Evelyn Castro
+          loading: lazy
+    - quote: No Instituto Educações, É incrível ver tantas oportunidades diferentes que se ajustam a diferentes perfis acadêmicos.
+      author:
+        name:  Vinícius C.
+        description: Bolsista
+        avatar:
+          alt: Vinícius Cabral
+          loading: lazy
+    - quote: "Não poderia estar mais grata ao Instituto Educações! não só me ajudou a encontrar uma bolsa de estudos adequada, mas também me orientou durante todo o processo de inscrição."
+      author:
+        name:  Ágata A.
+        description: Bolsista
+        avatar:
+          alt: Ágata Alves
+          loading: lazy
+    - quote: Agradeço ao Instituto Educações por me conectar com bolsas de estudo que nem sabia que existiam. Agora estou estudando em uma instituição de renome.
+      author:
+        name: Marcos R.
+        description: Bolsista
+        avatar:
+          alt: Marcos Soares  Ribeiro
+          loading: lazy
+    - quote: Encontrar bolsas de estudos nunca foi tão fácil. Recomendo para todos que buscam oportunidades educacionais.
+      author:
+        name: João Maciel
+        description: Bolsista
+        avatar:
+          alt: João Maciel
+          loading: lazy
+    - quote: Fiquei impressionado com a variedade de oportunidades disponíveis, todas de ótima qualidade e feitas para se encaixar em diferentes tipos de estudantes. O Instituto Educações realmente abre um leque de opções incríveis para quem está buscando sua bolsa de estudos.
+      author:
+        name: Edson M.
+        description: Bolsista
+        avatar:
+          alt: Edson Mesquita
+          loading: lazy
+logos:
+  title: Trusted by the world's best
+  icons:
+    - i-simple-icons-amazonaws
+    - i-simple-icons-heroku
+    - i-simple-icons-netlify
+    - i-simple-icons-vercel
+    - i-simple-icons-cloudflare
