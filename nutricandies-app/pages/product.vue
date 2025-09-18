@@ -133,11 +133,11 @@ import OpniaoEspecialista from '@/components/Product/OpEspecialista.vue'
     </UContainer>
   </section>
 
-  <!-- Opinião de Espercialista -->
+  <!-- Opinião de Especialista -->
   <section>
     <div class="container mx-auto py-4 sm:py-16 mt-0 sm:mt-5 mb-16 sm:mb-20">
       <h2 class="text-primaria text-center text-2xl md:text-4xl lg:text-5xl font-bold tracking-tight dark:text-white">
-        Opinião de Espercialista
+        Opinião de Especialista
       </h2>
       <OpniaoEspecialista />
     </div>
